@@ -1,5 +1,3 @@
-# Configuring Visual Studio Code Environment
-
 To configure Visual Studio Code (VS Code) for development, follow these steps to set up and optimize your development environment.
 
 ## Step 1: Install Essential Extensions

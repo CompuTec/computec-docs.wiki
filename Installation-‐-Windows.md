@@ -88,7 +88,7 @@ Now that you have Chocolatey installed, you can use it to install Visual Studio 
 
     ```bash
     git clone https://github.com/CompuTec/computec-docs.git
-    cd your-repo
+    cd computec-docs
     ```
 
 2. **Install the dependencies**
